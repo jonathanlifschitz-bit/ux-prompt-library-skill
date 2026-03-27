@@ -1,7 +1,7 @@
 ---
 name: ux-prompt-library
 description: >
-  UX/UI prompt assistant covering two areas: (1) the RACE framework for general UX tasks — microcopy, accessibility review, wireframe layout, user flow mapping, and UX research; (2) Figma Make prompting — guidelines setup, initial prompt, wireframe-to-prototype flows (layout + logic), image generation, and fixing visual or logic bugs. Trigger when a designer asks for help structuring a prompt, using Figma Make, writing AI prompts for UX tasks, generating images for a product, or debugging a prototype.
+  UX/UI prompt assistant covering two areas: (1) the RACE framework for general UX tasks — microcopy, wireframe layout, user flow mapping, and UX research; (2) Figma Make prompting — guidelines setup, initial prompt, wireframe-to-prototype flows (layout + logic), image generation, and fixing visual or logic bugs. Trigger when a designer asks for help structuring a prompt, using Figma Make, writing AI prompts for UX tasks, generating images for a product, or debugging a prototype. For accessibility-specific prompts and WCAG checklists, use the accessibility-xl skill instead.
 ---
 
 # UX Prompt Library — RACE Framework
@@ -21,7 +21,7 @@ When a designer comes to you with a UX task, do two things:
 
 ---
 
-## The 5 Core Use Cases
+## The 4 Core Use Cases
 
 ### 1. Microcopy & UX Writing
 
@@ -42,27 +42,7 @@ When a designer comes to you with a UX task, do two things:
 
 ---
 
-### 2. Accessibility Review
-
-**When to use:** Reviewing a screen, flow, or component for WCAG compliance. Color palette checks, form design, interactive elements.
-
-**How to apply RACE:**
-- Role: Accessibility consultant
-- Action: Review [screen or component description] for WCAG 2.2 Level AA compliance
-- Context: Include colors (hex codes if available), component types, interaction patterns, target devices
-- Expectation: List of issues with severity + specific fix for each
-
-**Key areas to always check:**
-- Color contrast: 4.5:1 for normal text, 3:1 for large text and UI components
-- Never convey information through color alone — add icons, labels, or patterns
-- Touch targets: minimum 24×24px, recommended 44×44px
-- Form fields: labeled (not just placeholder text), required fields marked, errors specific and actionable
-- Focus states: visible on all interactive elements
-- Plain language: no jargon, no sensory-only references ("the red button", "on the right")
-
----
-
-### 3. Wireframe Layout Suggestions
+### 2. Wireframe Layout Suggestions
 
 **When to use:** Planning a new screen or flow, exploring layout alternatives, structuring information hierarchy.
 
@@ -147,7 +127,7 @@ Before finalizing any prompt, verify:
 
 ## How to Use This Skill
 
-When a designer asks for any of the 5 use cases above:
+When a designer asks for any of the 4 use cases above:
 
 1. **Identify the use case** (microcopy, accessibility, wireframe, user flow, or research)
 2. **Ask for any missing context** if the request is too vague (product type, audience, constraints)
